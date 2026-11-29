@@ -6,6 +6,16 @@
     <description>Updates to Contrail Preview for the Mac.</description>
     <language>en</language>
     <item>
+      <title>Contrail 0.18.0 Preview</title>
+      <link>https://github.com/Nkr1shna/contrail-releases/releases/tag/v0.18.0-pre</link>
+      <sparkle:version>1292.0</sparkle:version>
+      <sparkle:shortVersionString>0.18.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.4</sparkle:minimumSystemVersion>
+      <pubDate>Sun, 29 Nov 2026 20:15:56 GMT</pubDate>
+      <description>&lt;p&gt;Contrail 0.18.0 Preview.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Fixed a crash when opening Help ▸ Report an Issue&lt;/li&gt;&lt;li&gt;Addresses like `babycam:8080` now open instead of searching&lt;/li&gt;&lt;li&gt;Fixed extension WebSockets dropping when an extension page closed&lt;/li&gt;&lt;li&gt;iPhone and iPad open typed `http://` addresses without trying https&lt;/li&gt;&lt;li&gt;Typed `http://` addresses now open as typed&lt;/li&gt;&lt;li&gt;Paste images straight into the feedback description&lt;/li&gt;&lt;li&gt;Blocked pop-ups are listed in the order the page asked&lt;/li&gt;&lt;li&gt;Addresses opened over the HTTPS-First warning now load&lt;/li&gt;&lt;li&gt;⌘L always selects the address, so typing replaces it&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/Nkr1shna/contrail-releases/releases/tag/v0.18.0-pre"&gt;Release notes and download&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/Nkr1shna/contrail-releases/releases/download/v0.18.0-pre/Contrail-Preview-0.18.0-1292.0.dmg" length="32063267" type="application/x-apple-diskimage" sparkle:edSignature="9HYWDPjBY3Og0ROXbTZNHVDhNcuekbdqfIWrhk5IDbipL7YaVohUvRrem5u+hOaYkaFzT2CK8RoTpG3ayLYbBg==" />
+    </item>
+    <item>
       <title>Contrail 0.17.0 Preview</title>
       <link>https://github.com/Nkr1shna/contrail-releases/releases/tag/v0.17.0-pre</link>
       <sparkle:version>1229.0</sparkle:version>
