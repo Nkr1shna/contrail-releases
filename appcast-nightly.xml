@@ -6,6 +6,16 @@
     <description>Updates to Contrail Nightly for the Mac.</description>
     <language>en</language>
     <item>
+      <title>Contrail 0.18.0 Nightly (1331)</title>
+      <link>https://github.com/Nkr1shna/contrail-releases/releases/tag/nightly-1331</link>
+      <sparkle:version>1331</sparkle:version>
+      <sparkle:shortVersionString>0.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.4</sparkle:minimumSystemVersion>
+      <pubDate>Thu, 10 Dec 2026 01:24:49 GMT</pubDate>
+      <description>&lt;p&gt;Contrail 0.18.0 Nightly (1331).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Nkr1shna/contrail-releases/releases/tag/nightly-1331"&gt;Release notes and download&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/Nkr1shna/contrail-releases/releases/download/nightly-1331/Contrail-Nightly-0.18-1331.dmg" length="32012799" type="application/x-apple-diskimage" sparkle:edSignature="ytqrV07+q49e+NUyGuEcBB0FN6nE8Yozz4RmBM80/opvNA4l/sxSclGJXs0/7v88eZF4bfuI7paq5BbWksDsDg==" />
+    </item>
+    <item>
       <title>Contrail 0.18.0 Nightly (1320)</title>
       <link>https://github.com/Nkr1shna/contrail-releases/releases/tag/nightly-1320</link>
       <sparkle:version>1320</sparkle:version>
@@ -94,16 +104,6 @@
       <pubDate>Tue, 24 Nov 2026 09:30:07 GMT</pubDate>
       <description>&lt;p&gt;Contrail 0.14.0 Nightly (1019).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Nkr1shna/contrail-releases/releases/tag/nightly-1019"&gt;Release notes and download&lt;/a&gt;&lt;/p&gt;</description>
       <enclosure url="https://github.com/Nkr1shna/contrail-releases/releases/download/nightly-1019/Contrail-Nightly-0.14-1019.dmg" length="30114801" type="application/x-apple-diskimage" sparkle:edSignature="3aZLWVvdpZjO4q7Ri6nXrtlAXKgvPxGHYqVN5HFeRPk0GJ19SkIP/bBLjsYEWXjma0M9W0kXg5WU005qhoe/Bg==" />
-    </item>
-    <item>
-      <title>Contrail 0.14.0 Nightly (983)</title>
-      <link>https://github.com/Nkr1shna/contrail-releases/releases/tag/nightly-983</link>
-      <sparkle:version>983</sparkle:version>
-      <sparkle:shortVersionString>0.14</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.4</sparkle:minimumSystemVersion>
-      <pubDate>Fri, 20 Nov 2026 09:31:34 GMT</pubDate>
-      <description>&lt;p&gt;Contrail 0.14.0 Nightly (983).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Nkr1shna/contrail-releases/releases/tag/nightly-983"&gt;Release notes and download&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://github.com/Nkr1shna/contrail-releases/releases/download/nightly-983/Contrail-Nightly-0.14-983.dmg" length="29848558" type="application/x-apple-diskimage" sparkle:edSignature="yXeBYQmNHuTyAp9Mofk5ZcH3OyEhPyg5BQdc07WIbQnhdb5kYPhpOXfeRn4fNhw3D616cxvy7w2bQJFLFVKHBw==" />
     </item>
   </channel>
 </rss>
