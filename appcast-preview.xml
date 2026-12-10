@@ -6,6 +6,16 @@
     <description>Updates to Contrail Preview for the Mac.</description>
     <language>en</language>
     <item>
+      <title>Contrail 0.19.0 Preview</title>
+      <link>https://github.com/Nkr1shna/contrail-releases/releases/tag/v0.19.0-pre</link>
+      <sparkle:version>1333.0</sparkle:version>
+      <sparkle:shortVersionString>0.19.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.4</sparkle:minimumSystemVersion>
+      <pubDate>Thu, 10 Dec 2026 04:46:34 GMT</pubDate>
+      <description>&lt;p&gt;Contrail 0.19.0 Preview.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Usage counts include the day a device first opens Contrail&lt;/li&gt;&lt;li&gt;Fixed: open Favorites on iPad close with a tap&lt;/li&gt;&lt;li&gt;Fixed: iPad Settings and History open by touch&lt;/li&gt;&lt;li&gt;Fixed: iPad Command Bar has Cancel and closes with VoiceOver&lt;/li&gt;&lt;li&gt;Fixed: tabs dragged onto Favorites sometimes slid back&lt;/li&gt;&lt;li&gt;Fixed: extension WebSockets could hang when their relay stalled&lt;/li&gt;&lt;li&gt;Fixed: tabs you&amp;#x27;re reading no longer auto-archive from another device&lt;/li&gt;&lt;li&gt;iPhone and iPad downloads finish and appear in Files&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/Nkr1shna/contrail-releases/releases/tag/v0.19.0-pre"&gt;Release notes and download&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/Nkr1shna/contrail-releases/releases/download/v0.19.0-pre/Contrail-Preview-0.19.0-1333.0.dmg" length="32101568" type="application/x-apple-diskimage" sparkle:edSignature="C2PuPWTIuMrYxMrUgUFBuUP7MseNj8zkhVCRw58gbu0kZBnsliE973S4FIIBJVE66bpnqTE9q+FkhGXB9zmCDg==" />
+    </item>
+    <item>
       <title>Contrail 0.18.1 Preview</title>
       <link>https://github.com/Nkr1shna/contrail-releases/releases/tag/v0.18.1-pre</link>
       <sparkle:version>1292.2</sparkle:version>
