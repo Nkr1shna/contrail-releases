@@ -6,6 +6,16 @@
     <description>Updates to Contrail Preview for the Mac.</description>
     <language>en</language>
     <item>
+      <title>Contrail 0.18.1 Preview</title>
+      <link>https://github.com/Nkr1shna/contrail-releases/releases/tag/v0.18.1-pre</link>
+      <sparkle:version>1292.2</sparkle:version>
+      <sparkle:shortVersionString>0.18.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.4</sparkle:minimumSystemVersion>
+      <pubDate>Thu, 10 Dec 2026 02:53:08 GMT</pubDate>
+      <description>&lt;p&gt;Contrail 0.18.1 Preview.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Fixed: tabs you&amp;#x27;re reading no longer auto-archive from another device&lt;/li&gt;&lt;li&gt;iPhone and iPad downloads finish and appear in Files&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/Nkr1shna/contrail-releases/releases/tag/v0.18.1-pre"&gt;Release notes and download&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/Nkr1shna/contrail-releases/releases/download/v0.18.1-pre/Contrail-Preview-0.18.1-1292.2.dmg" length="32099161" type="application/x-apple-diskimage" sparkle:edSignature="AugCDgg+PnbonYX+OxtEHFNTJHp+4WvSp/EOPYH5kfCcw96s7bRw6DfVIIBlf8orq/YB2DVkpc0WrEF+7R1YCw==" />
+    </item>
+    <item>
       <title>Contrail 0.18.0 Preview</title>
       <link>https://github.com/Nkr1shna/contrail-releases/releases/tag/v0.18.0-pre</link>
       <sparkle:version>1292.0</sparkle:version>
