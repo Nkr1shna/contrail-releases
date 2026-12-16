@@ -6,6 +6,18 @@
     <description>Updates to Contrail for the Mac.</description>
     <language>en</language>
     <item>
+      <title>Contrail 0.20.0</title>
+      <link>https://github.com/Nkr1shna/contrail-releases/releases/tag/v0.20.0</link>
+      <sparkle:version>1342.0</sparkle:version>
+      <sparkle:shortVersionString>0.20.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.4</sparkle:minimumSystemVersion>
+      <pubDate>Wed, 16 Dec 2026 19:09:53 GMT</pubDate>
+      <description>&lt;p&gt;Contrail 0.20.0.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Nkr1shna/contrail-releases/releases/tag/v0.20.0"&gt;Release notes and download&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/Nkr1shna/contrail-releases/releases/download/v0.20.0/Contrail-0.20.0-1342.0.dmg" length="32051364" type="application/x-apple-diskimage" sparkle:edSignature="ahQZn4/Emn94uUaFl4aeWoNqHeG578QnOswqeC6byMWHRLwE08NGcls1qvAuetplsyuV5nw3FlLUf+wxycBYDA==" />
+      <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+      <sparkle:criticalUpdate sparkle:version="1229.2" />
+    </item>
+    <item>
       <title>Contrail 0.19.0</title>
       <link>https://github.com/Nkr1shna/contrail-releases/releases/tag/v0.19.0</link>
       <sparkle:version>1333.0</sparkle:version>
